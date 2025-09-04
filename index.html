@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Landing Page</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <!-- animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <!--open nav-->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark fixed-top"
+      style="background: rgba(156, 37, 17, 255)"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#">Portofolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#profile">Profile</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skils">Skils</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#project">Project</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- nav close -->
+
+    <!-- open hero -->
+
+    <div class="container-fluid hero">
+      <div class="container text-center" id="hero">
+        <h2 data-aos="zoom-out" class="display-4 fw-bold">
+        Selamat Datang di
+        <span style="background-color: rgba(231, 255, 73, 0.6);">
+            Web Saya
+        </span>
+        </h2>
+        <p class="display-6" data-aos="flip-up">Lorem ipsum dolor sit amet</p>
+      </div>
+    </div>
+    <!-- close hero -->
+
+    <!-- open profile -->
+    <section class="project">
+      <div class="container-fluid pt-4">
+        <div class="container text-center" id="project">
+          <h2 class="display-5 fw-bold">
+            My <span style="color: rgb(238, 255, 0)">Hero</span>
+          </h2>
+          <p>Ini adalah Hero di To Be Hero X</p>
+
+          <div class="row pt-4 justify-content-center">
+            <div class="col-md-4 pt-4">
+              <!-- prpject 1 -->
+              <div
+                data-aos="flip-left"
+                class="card border-info"
+                style="width: 18rem"
+              >
+                <img src="img/x.png" class="card-img-top" alt="project1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text text-black">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 pt-4">
+              <!-- prpject 2 -->
+              <div
+                data-aos="flip-right"
+                class="card border-info"
+                style="width: 18rem"
+              >
+                <img src="img/queen.png" class="card-img-top" alt="project1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text text-black">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div data-aos="flip-left" class="col-md-4 pt-4">
+              <!-- prpject 3 -->
+              <div class="card border-danger" style="width: 18rem">
+                <img src="img/dragon.png" class="card-img-top" alt="project1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text text-black">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div data-aos="flip-right" class="col-md-4 pt-4 pb-4">
+              <!-- prpject 4 -->
+              <div class="card border-danger" style="width: 18rem">
+                <img src="img/ghost.png" class="card-img-top" alt="project1" />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text text-black">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container profile pt-4 pb-4">
+        <div class="container" id="profile">
+            <h2 class="display-5 text-center fw-bold">
+            Hero-X <span style="color: rgb(238, 255, 0)">Profile</span>
+            </h2>
+            <p class="text-center">Lorem, ipsum.</p>
+
+            <div class="row justify-content-center align-items-center">
+            <!-- Gambar -->
+            <div class="col-md-6 text-center">
+                <div class="card mx-auto" style="width: 18rem">
+                <img
+                    data-aos="fade-up"
+                    data-aos-anchor-placement="bottom-bottom"
+                    src="img/Xwork.gif"
+                    class="card-img-top"
+                    alt="profile"
+                />
+                </div>
+            </div>
+
+            <!-- Teks -->
+            <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <div class="text-md-start text-center">
+                <h5>Hero X</h5>
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                    Voluptatum iste, quam harum consequuntur sint sed nulla
+                    veritatis nihil iure error facilis obcaecati quo dignissimos
+                    tempora!
+                </p>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- close project -->
+
+    <!-- open skill -->
+    <section id="skils">
+      <div class="container-fluid">
+        <div class="container text-center">
+          <h3 class="display-5 fw-bold">
+            Hero-X <span style="color: rgb(238, 255, 0)">Skills</span>
+          </h3>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vero
+            asperiores, vel accusamus possimus minus nisi!
+          </p>
+          <div class="row pt-3 pb-3">
+            <div class="col-md-3">
+              <i class="fa-solid fa-pencil fa-2x"></i>
+              <p>Draw</p>
+            </div>
+            <div class="col-md-3">
+              <i class="fa-solid fa-pen-nib fa-2x"></i>
+              <p>Design</p>
+            </div>
+            <div class="col-md-3">
+              <i class="fa-solid fa-code fa-2x"></i>
+              <p>Coding</p>
+            </div>
+            <div class="col-md-3">
+              <i class="fa-solid fa-bed fa-2x"></i>
+              <p>Sleep</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- close skill -->
+    <!-- open contact -->
+    <section id="contact">
+      <div class="container-fluid">
+        <div class="container pt-2">
+          <h3 class="display-5 fw-bold">
+            Hero-X <span style="color: rgb(238, 255, 0)">Contact</span>
+          </h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur,
+            quaerat!
+          </p>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label"
+                  >Email address</label
+                >
+                <input
+                  type="email"
+                  class="form-control"
+                  id="exampleFormControlInput1"
+                  placeholder="name@example.com"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label"
+                  >Example textarea</label
+                >
+                <textarea
+                  class="form-control"
+                  id="exampleFormControlTextarea1"
+                  rows="3"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-warning">Kirim</button>
+            </div>
+            <div class="col-md-6">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0406580506187!2d107.00966937534248!3d-6.258374793730177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698e7960ab7ca1%3A0xca8cbb6e2ea6a9ff!2sDprd%20Kota%20Bekasi%2C%20Margahayu%2C%20Kec.%20Bekasi%20Tim.%2C%20Kota%20Bks%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1756955653703!5m2!1sid!2sid"
+                width="600"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- close contacr -->
+    <!-- footer -->
+    <section id="footer" class="pt-5">
+    <div class="footer pt-1 text-center">
+        <div style="background-color: rgba(156, 37, 17, 255)">
+        <a
+            href="https://www.instagram.com/yoirachie/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <i
+            style="color: rgb(255, 255, 255)"
+            class="fa-brands fa-square-instagram fa-2x"
+            ></i>
+        </a>
+        </div>
+        <div style="background-color: rgba(156, 37, 17, 255)">
+        <figure>
+            <blockquote class="blockquote">
+            <p>
+                &copy; <span style="color: rgb(238, 255, 0)">Raey.com</span> | Skibidi
+            </p>
+            </blockquote>
+            <figcaption style="color: rgb(255, 255, 255)" class="blockquote-footer">
+            Est.
+            <script>
+                document.write(new Date().getFullYear());
+            </script>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+      <svg
+        id="wave"
+        style="transform: rotate(0deg); transition: 0.3s"
+        viewBox="0 0 1440 260"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="sw-gradient-0" x1="0" x2="0" y1="1" y2="0">
+            <stop
+              stop-color="rgba(79.569, 29.336, 13.202, 1)"
+              offset="0%"
+            ></stop>
+            <stop stop-color="rgba(255, 11, 11, 1)" offset="100%"></stop>
+          </linearGradient>
+        </defs>
+        <path
+          style="transform: translate(0, 0px); opacity: 1"
+          fill="url(#sw-gradient-0)"
+          d="M0,26L30,34.7C60,43,120,61,180,56.3C240,52,300,26,360,17.3C420,9,480,17,540,56.3C600,95,660,165,720,169C780,173,840,113,900,108.3C960,104,1020,156,1080,147.3C1140,139,1200,69,1260,39C1320,9,1380,17,1440,21.7C1500,26,1560,26,1620,47.7C1680,69,1740,113,1800,138.7C1860,165,1920,173,1980,169C2040,165,2100,147,2160,156C2220,165,2280,199,2340,208C2400,217,2460,199,2520,164.7C2580,130,2640,78,2700,60.7C2760,43,2820,61,2880,65C2940,69,3000,61,3060,73.7C3120,87,3180,121,3240,117C3300,113,3360,69,3420,78C3480,87,3540,147,3600,169C3660,191,3720,173,3780,164.7C3840,156,3900,156,3960,138.7C4020,121,4080,87,4140,78C4200,69,4260,87,4290,95.3L4320,104L4320,260L4290,260C4260,260,4200,260,4140,260C4080,260,4020,260,3960,260C3900,260,3840,260,3780,260C3720,260,3660,260,3600,260C3540,260,3480,260,3420,260C3360,260,3300,260,3240,260C3180,260,3120,260,3060,260C3000,260,2940,260,2880,260C2820,260,2760,260,2700,260C2640,260,2580,260,2520,260C2460,260,2400,260,2340,260C2280,260,2220,260,2160,260C2100,260,2040,260,1980,260C1920,260,1860,260,1800,260C1740,260,1680,260,1620,260C1560,260,1500,260,1440,260C1380,260,1320,260,1260,260C1200,260,1140,260,1080,260C1020,260,960,260,900,260C840,260,780,260,720,260C660,260,600,260,540,260C480,260,420,260,360,260C300,260,240,260,180,260C120,260,60,260,30,260L0,260Z"
+        ></path>
+        <defs>
+          <linearGradient id="sw-gradient-1" x1="0" x2="0" y1="1" y2="0">
+            <stop
+              stop-color="rgba(134.212, 58.659, 34.394, 1)"
+              offset="0%"
+            ></stop>
+            <stop
+              stop-color="rgba(255, 71.107, 71.107, 1)"
+              offset="100%"
+            ></stop>
+          </linearGradient>
+        </defs>
+        <path
+          style="transform: translate(0, 50px); opacity: 0.9"
+          fill="url(#sw-gradient-1)"
+          d="M0,156L30,130C60,104,120,52,180,39C240,26,300,52,360,78C420,104,480,130,540,121.3C600,113,660,69,720,73.7C780,78,840,130,900,156C960,182,1020,182,1080,177.7C1140,173,1200,165,1260,156C1320,147,1380,139,1440,134.3C1500,130,1560,130,1620,112.7C1680,95,1740,61,1800,78C1860,95,1920,165,1980,169C2040,173,2100,113,2160,78C2220,43,2280,35,2340,47.7C2400,61,2460,95,2520,112.7C2580,130,2640,130,2700,117C2760,104,2820,78,2880,65C2940,52,3000,52,3060,65C3120,78,3180,104,3240,99.7C3300,95,3360,61,3420,52C3480,43,3540,61,3600,65C3660,69,3720,61,3780,69.3C3840,78,3900,104,3960,134.3C4020,165,4080,199,4140,195C4200,191,4260,147,4290,125.7L4320,104L4320,260L4290,260C4260,260,4200,260,4140,260C4080,260,4020,260,3960,260C3900,260,3840,260,3780,260C3720,260,3660,260,3600,260C3540,260,3480,260,3420,260C3360,260,3300,260,3240,260C3180,260,3120,260,3060,260C3000,260,2940,260,2880,260C2820,260,2760,260,2700,260C2640,260,2580,260,2520,260C2460,260,2400,260,2340,260C2280,260,2220,260,2160,260C2100,260,2040,260,1980,260C1920,260,1860,260,1800,260C1740,260,1680,260,1620,260C1560,260,1500,260,1440,260C1380,260,1320,260,1260,260C1200,260,1140,260,1080,260C1020,260,960,260,900,260C840,260,780,260,720,260C660,260,600,260,540,260C480,260,420,260,360,260C300,260,240,260,180,260C120,260,60,260,30,260L0,260Z"
+        ></path>
+        <defs>
+          <linearGradient id="sw-gradient-2" x1="0" x2="0" y1="1" y2="0">
+            <stop
+              stop-color="rgba(129.658, 41.153, 12.728, 1)"
+              offset="0%"
+            ></stop>
+            <stop
+              stop-color="rgba(252.605, 173.925, 0, 1)"
+              offset="100%"
+            ></stop>
+          </linearGradient>
+        </defs>
+        <path
+          style="transform: translate(0, 100px); opacity: 0.8"
+          fill="url(#sw-gradient-2)"
+          d="M0,52L30,43.3C60,35,120,17,180,21.7C240,26,300,52,360,60.7C420,69,480,61,540,82.3C600,104,660,156,720,156C780,156,840,104,900,86.7C960,69,1020,87,1080,91C1140,95,1200,87,1260,69.3C1320,52,1380,26,1440,17.3C1500,9,1560,17,1620,56.3C1680,95,1740,165,1800,164.7C1860,165,1920,95,1980,86.7C2040,78,2100,130,2160,164.7C2220,199,2280,217,2340,208C2400,199,2460,165,2520,125.7C2580,87,2640,43,2700,43.3C2760,43,2820,87,2880,86.7C2940,87,3000,43,3060,60.7C3120,78,3180,156,3240,182C3300,208,3360,182,3420,151.7C3480,121,3540,87,3600,82.3C3660,78,3720,104,3780,134.3C3840,165,3900,199,3960,177.7C4020,156,4080,78,4140,47.7C4200,17,4260,35,4290,43.3L4320,52L4320,260L4290,260C4260,260,4200,260,4140,260C4080,260,4020,260,3960,260C3900,260,3840,260,3780,260C3720,260,3660,260,3600,260C3540,260,3480,260,3420,260C3360,260,3300,260,3240,260C3180,260,3120,260,3060,260C3000,260,2940,260,2880,260C2820,260,2760,260,2700,260C2640,260,2580,260,2520,260C2460,260,2400,260,2340,260C2280,260,2220,260,2160,260C2100,260,2040,260,1980,260C1920,260,1860,260,1800,260C1740,260,1680,260,1620,260C1560,260,1500,260,1440,260C1380,260,1320,260,1260,260C1200,260,1140,260,1080,260C1020,260,960,260,900,260C840,260,780,260,720,260C660,260,600,260,540,260C480,260,420,260,360,260C300,260,240,260,180,260C120,260,60,260,30,260L0,260Z"
+        ></path>
+      </svg>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
